@@ -1,0 +1,36 @@
+# ============================================================
+# PS5 Stock Tracker - Products Configuration
+# ============================================================
+# Add or remove products freely. Each product must have a name
+# and optionally a URL per retailer. Leave a retailer URL blank
+# or omit it to skip that retailer for a given product.
+# ============================================================
+
+products:
+  - name: "PS5 Slim Disc Edition"
+    amazon: "https://www.amazon.in/dp/B0CY5QW186/?coliid=I1AA5KL3UYP2OK&colid=13JZ2NXOCPZWU&psc=0&ref_=list_c_wl_lv_ov_lig_dp_it"
+    flipkart: ""
+    blinkit: "https://blinkit.com/prn/sony-ps5-console-slim/prid/547392"
+    croma: "https://www.croma.com/sony-playstation-5-slim-1tb-ssd-gaming-console-white-/p/305985"
+    vijaysales: "https://www.vijaysales.com/p/252606/sony-playstationr5-disc-sa-e-edition-console-video-game-ps5r-slim"
+
+  - name: "PS5 Slim Digital Edition"
+    amazon: "https://www.amazon.in/dp/B0CY5QW186"
+    flipkart: "https://www.flipkart.com/sony-ps5-digital-cfi-2116b01y-825-gb/p/itm7124b7348127b"
+    blinkit: "https://blinkit.com/prn/sony-ps5-digital-edition-slim/prid/547393"
+    croma: "https://www.croma.com/sony-playstation-5-1tb-ssd-digital-edition-slim-gaming-console-white-/p/316841"
+    vijaysales: "https://www.vijaysales.com/p/254870/sony-playstationr5-digital-edition-console-video-game-825gb-ps5r-slim"
+
+  - name: "PS5 Pro Console"
+    amazon: ""
+    flipkart: ""
+    blinkit: ""
+    croma: ""
+    vijaysales: ""
+
+  # - name: "DualSense Controller"
+  #   amazon: "https://www.amazon.in/DualSense-Wireless-Controller-Black-PlayStation/dp/B09842ZHNM/ref=sr_1_1?crid=29Y7ZLVSX3Q8W&dib=eyJ2IjoiMSJ9.aY6bEdPnYNCO4etKdGSLpTLkgPNUSCobSpBV_ie4-fDjj1kPKvKmgpWyBKHkAlklJdtYk_8lnnyNnqbpuM31xP2yuUhjkL4Y5UIEbLysPkcX-uPDGJsbU3gcWDZ5nzac4cIGEJ-Al6m6_BX5ol5NIZe93e9bn8c5iD5b5MRDKZ-FZme9obfr6q_E9o__ww13K8DGhua-Al4r7Dqctx0hZ6KIkgq99rMIZZP2zEARyjo.NmMwcQIFg12Ikc6vB0YXUMBoET3h8pfovU5rrrPRVp8&dib_tag=se&keywords=DualSense+Controller&qid=1783339857&sprefix=dualsense+controller%2Caps%2C378&sr=8-1"
+  #   flipkart: "https://www.flipkart.com/sony-ps5-dualsense-wireless-controller/p/itm236e858323977?pid=ACCFZ552CD5VPNFQ&lid=LSTACCFZ552CD5VPNFQWDVXVU&marketplace=FLIPKART&q=DualSense+Controller&store=4rr%2Fkm5%2Fr39%2Fa7g&spotlightTagId=default_BestsellerId_4rr%2Fkm5%2Fr39%2Fa7g&srno=s_1_1&otracker=search&otracker1=search&fm=Search&iid=a383ea09-2777-4428-bb16-411d9b850241.ACCFZ552CD5VPNFQ.SEARCH&ppt=sp&ppn=sp&ssid=cxaab4y7ps0000001783339880881&qH=be75ca198b1c9d9e&ov_redirect=true&ov_redirect=true"
+  #   blinkit: ""
+  #   croma: "https://www.croma.com/sony-dualsense-wireless-gaming-controller-for-playstation-5-built-in-microphone-cfi-zct2w15x-rhythm-blue-/p/321989"
+  #   vijaysales: "https://www.vijaysales.com/p/235977/sony-dual-sense-wireless-controller-for-playstation-5-white"

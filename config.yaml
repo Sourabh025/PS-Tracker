@@ -1,0 +1,55 @@
+# ============================================================
+# PS5 Stock Tracker - Main Configuration
+# ============================================================
+
+# ---- Delivery / Location ----
+# Pincode used for delivery availability checks (Bangalore default)
+pincode: "560067"
+
+# ---- Scan Settings ----
+# How often to check stock, in seconds (minimum recommended: 20)
+check_interval: 30
+
+# Maximum time (seconds) to wait for a single site before timing out
+site_timeout: 15
+
+# ---- Browser Settings ----
+# Run Playwright in headless mode (true = no browser window visible)
+headless: true
+
+# Number of browser contexts to keep alive in the pool
+browser_pool_size: 3
+
+# ---- Notification Settings ----
+# Enable/disable Telegram notifications (requires .env credentials)
+telegram_enabled: true
+
+# Enable/disable desktop (OS-level) notifications
+desktop_notifications: true
+
+# Play a continuous alarm sound when stock is detected
+play_sound: true
+
+# Automatically open product URL in default browser when in stock
+open_browser: true
+
+# ---- Retry Settings ----
+# Maximum retry attempts per site per scan
+max_retries: 3
+
+# Base backoff delay in seconds for exponential retry
+retry_base_delay: 1.0
+
+# ---- Logging ----
+# Log level: DEBUG | INFO | WARNING | ERROR | CRITICAL
+log_level: "INFO"
+
+# Directory for log files (relative to project root)
+log_dir: "logs"
+
+# Retain log files for this many days
+log_retention_days: 14
+
+# ---- Database ----
+# Path to SQLite database file
+database_path: "database/tracker.db"

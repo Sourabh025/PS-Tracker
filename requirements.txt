@@ -1,0 +1,34 @@
+# Core async HTTP and browser
+playwright>=1.44.0
+aiohttp>=3.9.5
+httpx>=0.27.0
+
+# HTML parsing
+beautifulsoup4>=4.12.3
+lxml>=5.2.2
+
+# Configuration & environment
+PyYAML>=6.0.1
+python-dotenv>=1.0.1
+
+# Logging
+loguru>=0.7.2
+
+# Database
+aiosqlite>=0.20.0
+
+# Notifications
+playsound3>=2.3.0
+plyer>=2.1.0
+
+# Terminal UI
+rich>=13.7.1
+
+# Retry logic
+tenacity>=8.3.0
+
+# Dev / testing (optional)
+pytest>=8.2.0
+pytest-asyncio>=0.23.7
+pytest-mock>=3.14.0
+aioresponses>=0.7.6
